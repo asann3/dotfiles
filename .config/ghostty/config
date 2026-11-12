@@ -1,0 +1,17 @@
+font-family = HackGen35 Console NF
+macos-option-as-alt = true
+keybind = super+enter=ignore
+
+# New windows always start in ~ (don't inherit the focused surface's cwd)
+working-directory = home
+window-inherit-working-directory = false
+
+
+# Follow the macOS appearance (light/dark) automatically
+theme = light:Catppuccin Latte,dark:One Half Dark
+
+# Drop-down terminal: Ctrl+` from anywhere (needs Accessibility permission for Ghostty)
+keybind = global:ctrl+grave_accent=toggle_quick_terminal
+quick-terminal-position = top
+quick-terminal-size = 40%
+quick-terminal-screen = mouse

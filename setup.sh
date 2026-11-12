@@ -62,6 +62,7 @@ link .zshrc ~/.zshrc
 link .config/karabiner/karabiner.json ~/.config/karabiner/karabiner.json
 link .config/karabiner/assets/complex_modifications ~/.config/karabiner/assets/complex_modifications
 link .zsh/.p10k.zsh ~/.p10k.zsh
+link .config/ghostty/config ~/.config/ghostty/config
 
 # Personalize user.nix and stage it so nix can read it from git index
 cat > "$DOTFILES/user.nix" <<EOF
