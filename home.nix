@@ -137,6 +137,8 @@
     };
 
     shellInit = ''
+      # GUI アプリ内のターミナルは LANG が空で起動し、tmux が日本語を _ に置き換えるため
+      set -q LANG; or set -gx LANG en_US.UTF-8
       fish_add_path ~/bin/xelatex
       fish_add_path ~/.local/bin
       fish_add_path /opt/homebrew/bin
