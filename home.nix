@@ -137,6 +137,19 @@
       brew-x86 = "arch -x86_64 /usr/local/bin/brew";
     };
 
+    functions.claude-work = {
+      description = "Team プラン用の claude（設定ディレクトリを分ける）";
+      body = ''
+        set -l dir $HOME/.claude-work
+        mkdir -p $dir
+        # 設定は ~/.claude と共有する。認証情報は共有しない
+        for f in settings.json CLAUDE.md skills hooks
+          test -e $dir/$f; or ln -s $HOME/.claude/$f $dir/$f
+        end
+        env CLAUDE_CONFIG_DIR=$dir claude $argv
+      '';
+    };
+
     shellInit = ''
       # GUI アプリ内のターミナルは LANG が空で起動し、tmux が日本語を _ に置き換えるため
       set -q LANG; or set -gx LANG en_US.UTF-8
