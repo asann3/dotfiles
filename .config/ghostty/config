@@ -8,7 +8,11 @@ window-inherit-working-directory = false
 
 
 # Follow the macOS appearance (light/dark) automatically
-theme = light:Catppuccin Latte,dark:One Half Dark
+theme = light:Modus Operandi Tinted,dark:One Half Dark
+
+# Slightly larger text and looser line spacing for readability
+font-size = 14
+adjust-cell-height = 10%
 
 # Drop-down terminal: Ctrl+` from anywhere (needs Accessibility permission for Ghostty)
 keybind = global:ctrl+grave_accent=toggle_quick_terminal
