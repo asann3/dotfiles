@@ -130,6 +130,7 @@
   home.file.".config/git/ignore".source = ./.config/git/ignore;
 
   programs.home-manager.enable = true;
+  targets.darwin.copyApps.enableChecks = false;
   programs.fish = {
     enable = true;
     shellAliases = {
